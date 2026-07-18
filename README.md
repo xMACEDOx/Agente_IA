@@ -1,4 +1,4 @@
-# AI Agents Lab — Prof. Gaiotto
+# AI Agents 
 
 Curso Prático de Agentes de IA (16h) com LangGraph, LangChain e OpenAI.
 
@@ -156,5 +156,4 @@ Acesse: http://localhost:8000
 
 ## Autor
 
-**Sergio Gaiotto**
-- Professor FIA lab.data
+**Vinicius Macedo**
